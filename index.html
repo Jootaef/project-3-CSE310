@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>To-Do List App</title>
+    <link rel="stylesheet" href="style.css">
+    <!-- SweetAlert2 CDN -->
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>To-Do List App</h1>
+        </header>
+        
+        <main>
+            <!-- Task Input Section -->
+            <section class="task-input-section">
+                <div class="input-group">
+                    <input 
+                        type="text" 
+                        id="taskInput" 
+                        placeholder="Enter a new task..."
+                        maxlength="100"
+                    >
+                    <button id="addTaskBtn" class="btn btn-primary">
+                        Add Task
+                    </button>
+                </div>
+            </section>
+
+            <!-- Task Statistics -->
+            <section class="task-stats">
+                <div class="stats-container">
+                    <span class="stat-item">
+                        <strong>Total Tasks:</strong> <span id="totalTasks">0</span>
+                    </span>
+                    <span class="stat-item">
+                        <strong>Completed:</strong> <span id="completedTasks">0</span>
+                    </span>
+                    <span class="stat-item">
+                        <strong>Pending:</strong> <span id="pendingTasks">0</span>
+                    </span>
+                </div>
+            </section>
+
+            <!-- Task List Section -->
+            <section class="task-list-section">
+                <h2>Your Tasks</h2>
+                <ul id="taskList" class="task-list">
+                    <!-- Tasks will be dynamically added here -->
+                </ul>
+            </section>
+        </main>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
